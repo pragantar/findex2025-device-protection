@@ -1,0 +1,1 @@
+# findex2025-device-protection
