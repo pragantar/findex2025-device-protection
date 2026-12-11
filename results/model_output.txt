@@ -1,0 +1,148 @@
+protection M1: converged=True in 6 iterations; n=62745; economies=74; loglik=-35389.52
+protection M2: converged=True in 6 iterations; n=62745; economies=74; loglik=-30911.76
+pin_change M1: converged=True in 8 iterations; n=38085; economies=74; loglik=-14010.81
+pin_change M2: converged=True in 8 iterations; n=38085; economies=74; loglik=-13769.71
+exposure M1: converged=True in 8 iterations; n=62917; economies=74; loglik=-28957.60
+exposure M2: converged=True in 8 iterations; n=62917; economies=74; loglik=-28662.85
+victim M1: converged=True in 9 iterations; n=13969; economies=73; loglik=-3759.12
+victim M2: converged=True in 9 iterations; n=13969; economies=73; loglik=-3735.96
+protection M1:
+Cross-check with statsmodels GLM: largest coefficient difference = 6.99e-14
+protection M2:
+Cross-check with statsmodels GLM: largest coefficient difference = 2.62e-13
+pin_change M1:
+Cross-check with statsmodels GLM: largest coefficient difference = 1.85e-10
+pin_change M2:
+Cross-check with statsmodels GLM: largest coefficient difference = 1.15e-10
+exposure M1:
+Cross-check with statsmodels GLM: largest coefficient difference = 9.73e-14
+exposure M2:
+Cross-check with statsmodels GLM: largest coefficient difference = 7.03e-13
+victim M1:
+Cross-check with statsmodels GLM: largest coefficient difference = 2.25e-11
+victim M2:
+Cross-check with statsmodels GLM: largest coefficient difference = 2.81e-11
+
+=== protection M1 (log-odds, economy-clustered SE; fixed effects not shown) ===
+const           2.3987 (0.1538)  OR=11.009
+secondary       0.8425 (0.0450)  OR=2.322
+tertiary        1.4283 (0.0763)  OR=4.172
+female         -0.2711 (0.0335)  OR=0.763
+age            -0.0308 (0.0062)  OR=0.970
+age2           -0.0112 (0.0067)  OR=0.989
+inc_q2          0.1093 (0.0427)  OR=1.115
+inc_q3          0.2032 (0.0448)  OR=1.225
+inc_q4          0.2486 (0.0534)  OR=1.282
+inc_q5          0.4422 (0.0596)  OR=1.556
+employed        0.1621 (0.0360)  OR=1.176
+rural          -0.2471 (0.0353)  OR=0.781
+
+=== protection M2 (log-odds, economy-clustered SE; fixed effects not shown) ===
+const           0.6198 (0.1740)  OR=1.859
+secondary       0.4389 (0.0353)  OR=1.551
+tertiary        0.8367 (0.0648)  OR=2.309
+female         -0.2163 (0.0330)  OR=0.806
+age            -0.0393 (0.0064)  OR=0.961
+age2            0.0092 (0.0070)  OR=1.009
+inc_q2          0.0267 (0.0472)  OR=1.027
+inc_q3         -0.0051 (0.0489)  OR=0.995
+inc_q4         -0.0337 (0.0571)  OR=0.967
+inc_q5          0.0212 (0.0597)  OR=1.021
+employed        0.1128 (0.0351)  OR=1.119
+rural          -0.0925 (0.0406)  OR=0.912
+internet_use    0.9083 (0.0624)  OR=2.480
+account         0.3599 (0.0361)  OR=1.433
+smartphone      1.5769 (0.0843)  OR=4.840
+
+=== pin_change M1 (log-odds, economy-clustered SE; fixed effects not shown) ===
+const           3.3960 (0.2245)  OR=29.844
+secondary       1.0573 (0.0574)  OR=2.879
+tertiary        1.5432 (0.0843)  OR=4.680
+female         -0.5514 (0.0460)  OR=0.576
+age            -0.0455 (0.0083)  OR=0.956
+age2           -0.0085 (0.0089)  OR=0.992
+inc_q2          0.0614 (0.0726)  OR=1.063
+inc_q3          0.1639 (0.0773)  OR=1.178
+inc_q4          0.2626 (0.0798)  OR=1.300
+inc_q5          0.4958 (0.0854)  OR=1.642
+employed        0.1126 (0.0501)  OR=1.119
+rural          -0.2296 (0.0564)  OR=0.795
+
+=== pin_change M2 (log-odds, economy-clustered SE; fixed effects not shown) ===
+const           2.4285 (0.2294)  OR=11.342
+secondary       0.9034 (0.0581)  OR=2.468
+tertiary        1.3401 (0.0855)  OR=3.819
+female         -0.5243 (0.0470)  OR=0.592
+age            -0.0494 (0.0086)  OR=0.952
+age2            0.0002 (0.0093)  OR=1.000
+inc_q2          0.0136 (0.0733)  OR=1.014
+inc_q3          0.0724 (0.0797)  OR=1.075
+inc_q4          0.1516 (0.0800)  OR=1.164
+inc_q5          0.3447 (0.0880)  OR=1.412
+employed        0.0832 (0.0522)  OR=1.087
+rural          -0.1623 (0.0552)  OR=0.850
+internet_use    0.7015 (0.0753)  OR=2.017
+account         0.2142 (0.0509)  OR=1.239
+smartphone      0.3275 (0.0762)  OR=1.387
+
+=== exposure M1 (log-odds, economy-clustered SE; fixed effects not shown) ===
+const          -1.8192 (0.1272)  OR=0.162
+secondary       0.2663 (0.0480)  OR=1.305
+tertiary        0.5143 (0.0591)  OR=1.673
+female         -0.1458 (0.0356)  OR=0.864
+age             0.0342 (0.0061)  OR=1.035
+age2           -0.0422 (0.0073)  OR=0.959
+inc_q2          0.1010 (0.0445)  OR=1.106
+inc_q3          0.0871 (0.0525)  OR=1.091
+inc_q4          0.0882 (0.0456)  OR=1.092
+inc_q5          0.1614 (0.0484)  OR=1.175
+employed        0.2951 (0.0365)  OR=1.343
+rural          -0.1297 (0.0341)  OR=0.878
+
+=== exposure M2 (log-odds, economy-clustered SE; fixed effects not shown) ===
+const          -2.4065 (0.1336)  OR=0.090
+secondary       0.1025 (0.0458)  OR=1.108
+tertiary        0.2818 (0.0588)  OR=1.325
+female         -0.1134 (0.0357)  OR=0.893
+age             0.0308 (0.0063)  OR=1.031
+age2           -0.0360 (0.0075)  OR=0.965
+inc_q2          0.0708 (0.0461)  OR=1.073
+inc_q3          0.0232 (0.0533)  OR=1.024
+inc_q4          0.0043 (0.0472)  OR=1.004
+inc_q5          0.0463 (0.0505)  OR=1.047
+employed        0.2418 (0.0360)  OR=1.274
+rural          -0.0851 (0.0355)  OR=0.918
+internet_use    0.4512 (0.0591)  OR=1.570
+account         0.4282 (0.0359)  OR=1.535
+smartphone      0.0146 (0.0371)  OR=1.015
+
+=== victim M1 (log-odds, economy-clustered SE; fixed effects not shown) ===
+const          -4.0117 (0.2918)  OR=0.018
+secondary      -0.0933 (0.0959)  OR=0.911
+tertiary       -0.0890 (0.1844)  OR=0.915
+female         -0.1342 (0.0932)  OR=0.874
+age             0.0115 (0.0124)  OR=1.012
+age2           -0.0176 (0.0146)  OR=0.983
+inc_q2         -0.2147 (0.1641)  OR=0.807
+inc_q3         -0.1846 (0.1649)  OR=0.831
+inc_q4         -0.1173 (0.1487)  OR=0.889
+inc_q5         -0.1804 (0.1395)  OR=0.835
+employed        0.1463 (0.0948)  OR=1.158
+rural           0.0607 (0.1228)  OR=1.063
+
+=== victim M2 (log-odds, economy-clustered SE; fixed effects not shown) ===
+const          -4.3631 (0.2987)  OR=0.013
+secondary      -0.1840 (0.0946)  OR=0.832
+tertiary       -0.2291 (0.1798)  OR=0.795
+female         -0.1165 (0.0932)  OR=0.890
+age             0.0070 (0.0129)  OR=1.007
+age2           -0.0132 (0.0151)  OR=0.987
+inc_q2         -0.2393 (0.1620)  OR=0.787
+inc_q3         -0.2358 (0.1661)  OR=0.790
+inc_q4         -0.1670 (0.1566)  OR=0.846
+inc_q5         -0.2483 (0.1459)  OR=0.780
+employed        0.0948 (0.0955)  OR=1.099
+rural           0.0626 (0.1230)  OR=1.065
+internet_use    0.1083 (0.1507)  OR=1.114
+account         0.5648 (0.1382)  OR=1.759
+smartphone     -0.0410 (0.1527)  OR=0.960
