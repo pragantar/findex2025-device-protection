@@ -1,0 +1,18 @@
+# Findex microdata and anything derived from it: never commit (World Bank terms of use)
+data/*
+!data/README.md
+*.dta
+*.pkl
+*.pkl.gz
+findex*.csv
+
+# Local environment and run files
+.venv/
+venv/
+__pycache__/
+*.pyc
+logs/
+selftest_output/
+.idea/
+.vscode/
+.DS_Store
